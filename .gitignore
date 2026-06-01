@@ -1,0 +1,7 @@
+xcuserdata/
+.DS_Store
+*.pkg
+
+# SmoothAI build output (GPL requires source, not built binaries)
+/build/
+DerivedData/
